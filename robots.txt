@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://yuqiang-jianshe-gongcheng.pages.dev/sitemap.xml
